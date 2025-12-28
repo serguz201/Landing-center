@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Center - Cuentas Premium de Streaming | Netflix, Disney+, HBO Max y más</title>
+    <meta name="description" content="Compra cuentas premium de Netflix, Disney+, HBO Max, Spotify y más plataformas de streaming a los mejores precios en Perú. Entrega inmediata por WhatsApp."/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00e5ff",
+                        "secondary": "#a413ec",
+                        "accent": "#ffff00",
+                        "success": "#00ff88",
+                        "background-light": "#f0f9ff",
+                        "background-dark": "#0a0a16",
+                        "surface-dark": "#13132b",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { 
+                        "DEFAULT": "1rem", 
+                        "lg": "1.5rem", 
+                        "xl": "2rem", 
+                        "2xl": "2.5rem",
+                        "full": "9999px" 
+                    },
+                    backgroundImage: {
+                        'hero-gradient': 'linear-gradient(135deg, #0a0a16 0%, #13132b 50%, #1a1a3e 100%)',
+                        'neon-glow': 'radial-gradient(circle at center, rgba(0, 229, 255, 0.15) 0%, rgba(10, 10, 22, 0) 70%)',
+                        'card-gradient': 'linear-gradient(135deg, rgba(19, 19, 43, 0.8) 0%, rgba(10, 10, 22, 0.9) 100%)'
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 20px rgba(0, 229, 255, 0.3)' },
+                            '100%': { boxShadow: '0 0 30px rgba(0, 229, 255, 0.6)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .text-glow {
+            text-shadow: 0 0 30px rgba(0, 229, 255, 0.6), 0 0 60px rgba(0, 229, 255, 0.3);
+        }
+        .btn-glow {
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.5), 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 30px rgba(0, 229, 255, 0.7), 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+        }
+        @keyframes gradient-shift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        .gradient-animate {
+            background-size: 200% 200%;
+            animation: gradient-shift 8s ease infinite;
+        }
+        .whatsapp-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white antialiased selection:bg-primary selection:text-black overflow-x-hidden">
+
+<!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#0a0a16]/95 backdrop-blur-xl border-b border-primary/20 shadow-lg">
+    <div class="px-4 md:px-10 py-4 flex items-center justify-between max-w-[1400px] mx-auto w-full">
+        <div class="flex items-center gap-3 text-white">
+            <div class="relative">
+                <span class="material-symbols-outlined text-primary text-4xl drop-shadow-[0_0_12px_rgba(0,229,255,0.9)] animate-pulse-slow">bolt</span>
+                <div class="absolute inset-0 bg-primary/20 blur-xl rounded-full"></div>
+            </div>
+            <div>
+                <h2 class="text-white text-2xl font-black leading-tight tracking-tight uppercase">
+                    <span class="text-primary text-glow">Center</span>
+                </h2>
+                <p class="text-xs text-gray-400 font-medium">Streaming Premium</p>
+            </div>
+        </div>
+        <a href="https://wa.me/51932509767?text=Hola%20Center!%20Quiero%20información%20sobre%20cuentas%20premium" target="_blank" class="flex items-center justify-center rounded-full h-11 px-6 bg-gradient-to-r from-primary to-blue-500 hover:from-blue-500 hover:to-primary transition-all text-black text-sm font-bold border border-white/20 btn-glow transform hover:scale-105 active:scale-95">
+            <span class="material-symbols-outlined mr-2 text-[20px]">support_agent</span>
+            <span class="truncate">Contactar</span>
+        </a>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="relative flex flex-col items-center justify-start min-h-screen pt-24">
+    
+    <!-- Hero Section -->
+    <section class="w-full px-4 md:px-10 py-16 flex justify-center relative overflow-hidden">
+        <!-- Animated Background Elements -->
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-primary/20 rounded-full blur-[120px] pointer-events-none animate-float"></div>
+        <div class="absolute top-60 -right-40 w-[500px] h-[500px] bg-secondary/20 rounded-full blur-[120px] pointer-events-none animate-float" style="animation-delay: 1s;"></div>
+        <div class="absolute bottom-20 left-1/2 w-64 h-64 bg-accent/10 rounded-full blur-[100px] pointer-events-none animate-float" style="animation-delay: 2s;"></div>
+        
+        <div class="max-w-[1200px] w-full relative z-10">
+            <div class="rounded-2xl overflow-hidden relative min-h-[600px] flex flex-col items-center justify-center text-center p-8 md:p-16 shadow-[0_0_80px_rgba(0,229,255,0.15)] border border-primary/30 bg-gradient-to-br from-surface-dark/90 via-background-dark/95 to-surface-dark/90 backdrop-blur-sm">
+                
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-dark/80 backdrop-blur-md border border-primary/40 text-primary text-xs font-bold uppercase tracking-wider mb-6 shadow-[0_0_20px_rgba(0,229,255,0.3)] animate-glow">
+                    <span class="w-2.5 h-2.5 rounded-full bg-success animate-pulse"></span>
+                    Disponible 24/7
+                </div>
+                
+                <!-- Main Heading -->
+                <h1 class="text-white text-5xl md:text-7xl lg:text-8xl font-black leading-tight tracking-tighter drop-shadow-2xl mb-6">
+                    Tu Entretenimiento<br/>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-blue-400 to-accent text-glow gradient-animate">Sin Límites</span>
+                </h1>
+                
+                <!-- Subheading -->
+                <p class="text-gray-300 text-lg md:text-2xl font-medium max-w-2xl leading-relaxed mb-4">
+                    Accede a <span class="text-primary font-bold">Netflix, Disney+, HBO Max, Spotify</span> y más plataformas premium a precios increíbles
+                </p>
+                
+                <!-- Features List -->
+                <div class="flex flex-wrap justify-center gap-4 mb-8 max-w-3xl">
+                    <div class="flex items-center gap-2 bg-surface-dark/60 backdrop-blur-sm px-4 py-2 rounded-full border border-white/10">
+                        <span class="material-symbols-outlined text-success text-[20px]">verified</span>
+                        <span class="text-sm font-semibold text-gray-200">Entrega Inmediata</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-surface-dark/60 backdrop-blur-sm px-4 py-2 rounded-full border border-white/10">
+                        <span class="material-symbols-outlined text-success text-[20px]">shield</span>
+                        <span class="text-sm font-semibold text-gray-200">100% Seguro</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-surface-dark/60 backdrop-blur-sm px-4 py-2 rounded-full border border-white/10">
+                        <span class="material-symbols-outlined text-success text-[20px]">support</span>
+                        <span class="text-sm font-semibold text-gray-200">Soporte 24/7</span>
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <a class="group inline-flex items-center gap-3 bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:from-[#128C7E] hover:to-[#25D366] transition-all text-white px-10 py-5 rounded-full font-black text-xl shadow-[0_0_40px_rgba(37,211,102,0.6)] transform hover:scale-110 active:scale-95 border-2 border-white/30 gradient-animate" href="https://wa.me/51932509767?text=Hola%20Center!%20Quiero%20comprar%20una%20cuenta%20premium%20🎬" target="_blank">
+                    <svg fill="currentColor" height="32" viewBox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.472 14.382C17.11 14.362 14.655 13.154 14.29 13.154C13.929 13.154 13.568 13.757 13.203 14.123C12.839 14.489 12.478 14.382 11.936 14.123C11.396 13.864 10.155 12.723 9.423 11.417C8.689 10.111 9.417 9.948 9.959 8.868C10.5 7.788 10.231 7.246 10.051 6.885C9.871 6.524 8.789 3.931 8.246 2.894C7.705 1.858 7.164 2.272 6.804 2.272C6.444 2.272 6.082 2.292 5.72 2.292C5.359 2.292 4.755 2.455 4.394 2.997C4.033 3.539 2.5 4.978 2.5 7.915C2.5 10.852 4.636 13.689 4.997 14.123C5.358 14.557 9.17 20.355 14.976 22.868C20.781 25.38 20.781 23.57 21.324 23.393C21.866 23.216 23.673 22.25 24 21.307C24.327 20.364 24.327 19.554 24.146 19.374C23.965 19.193 23.513 19.013 23.061 18.992V18.992H23.061V18.992C23.061 18.992 17.834 14.402 17.472 14.382Z"></path>
+                    </svg>
+                    <span>Comprar por WhatsApp</span>
+                    <span class="material-symbols-outlined text-[28px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+                
+                <p class="text-gray-400 text-sm mt-4 flex items-center gap-2">
+                    <span class="material-symbols-outlined text-[18px] text-primary">call</span>
+                    +51 932 509 767
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <div class="w-full px-4 md:px-10 max-w-[1200px] mx-auto pb-8 relative z-10">
+        <div class="flex items-center gap-4 mb-2">
+            <span class="material-symbols-outlined text-accent drop-shadow-[0_0_8px_rgba(255,255,0,0.8)] text-4xl">local_activity</span>
+            <h2 class="text-white text-3xl md:text-4xl font-black">Servicios Disponibles</h2>
+            <div class="h-[2px] flex-1 bg-gradient-to-r from-primary/50 via-secondary/30 to-transparent ml-4"></div>
+        </div>
+        <p class="text-gray-400 text-lg mb-8">Elige tu plataforma favorita y empieza a disfrutar hoy mismo</p>
+    </div>
+
+    <section class="w-full px-4 md:px-10 pb-20 flex justify-center relative z-10">
+        <div class="max-w-[1200px] w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Netflix Card -->
+            <div class="group bg-gradient-to-br from-surface-dark/90 to-background-dark/95 rounded-2xl overflow-hidden shadow-xl border border-white/10 hover:border-primary transition-all duration-500 flex flex-col relative card-hover backdrop-blur-sm">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                <div class="h-52 w-full bg-cover bg-center relative" style='background-image: linear-gradient(rgba(0,0,0,0.3), rgba(19,19,43,0.8)), url("https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=800&q=80");'>
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-red-600/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-red-400/30 uppercase tracking-wider shadow-lg">4K UHD</span>
+                    </div>
+                    <div class="absolute bottom-4 left-4">
+                        <div class="text-red-600 font-black text-4xl drop-shadow-lg">N</div>
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-1 relative">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-white text-2xl font-black group-hover:text-primary transition-colors">Netflix Premium</h3>
+                        <span class="material-symbols-outlined text-gray-500 hover:text-red-500 transition-colors cursor-pointer">favorite_border</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">Películas, series y anime ilimitados. Mira en cualquier dispositivo, cancela cuando quieras.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">4 Pantallas</span>
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Sin Anuncios</span>
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Descarga</span>
+                    </div>
+                    <div class="mt-auto flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex flex-col">
+                            <span class="text-[11px] text-primary uppercase font-bold tracking-widest">Mensual</span>
+                            <span class="text-white text-3xl font-black">S/ 15<span class="text-lg text-gray-400">.00</span></span>
+                        </div>
+                        <a class="bg-gradient-to-r from-white to-gray-200 text-black hover:from-primary hover:to-blue-500 hover:text-black px-6 py-3 rounded-full font-bold text-sm transition-all duration-300 flex items-center gap-2 shadow-lg transform hover:scale-105 active:scale-95" href="https://wa.me/51932509767?text=Quiero%20Netflix%20Premium%20🎬" target="_blank">
+                            Comprar
+                            <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Disney+ Card -->
+            <div class="group bg-gradient-to-br from-surface-dark/90 to-background-dark/95 rounded-2xl overflow-hidden shadow-xl border border-white/10 hover:border-primary transition-all duration-500 flex flex-col relative card-hover backdrop-blur-sm">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                <div class="h-52 w-full bg-cover bg-center relative" style='background-image: linear-gradient(rgba(0,0,0,0.3), rgba(19,19,43,0.8)), url("https://images.unsplash.com/photo-1616530940355-351fabd9524b?w=800&q=80");'>
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-blue-600/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-blue-400/30 uppercase tracking-wider shadow-lg">Familiar</span>
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-1 relative">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-white text-2xl font-black group-hover:text-primary transition-colors">Disney+</h3>
+                        <span class="material-symbols-outlined text-gray-500 hover:text-blue-500 transition-colors cursor-pointer">favorite_border</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">Disney, Pixar, Marvel, Star Wars y National Geographic. Todo en un solo lugar.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">HD/4K</span>
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Contenido Exclusivo</span>
+                    </div>
+                    <div class="mt-auto flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex flex-col">
+                            <span class="text-[11px] text-primary uppercase font-bold tracking-widest">Mensual</span>
+                            <span class="text-white text-3xl font-black">S/ 12<span class="text-lg text-gray-400">.00</span></span>
+                        </div>
+                        <a class="bg-gradient-to-r from-white to-gray-200 text-black hover:from-primary hover:to-blue-500 hover:text-black px-6 py-3 rounded-full font-bold text-sm transition-all duration-300 flex items-center gap-2 shadow-lg transform hover:scale-105 active:scale-95" href="https://wa.me/51932509767?text=Quiero%20Disney+%20✨" target="_blank">
+                            Comprar
+                            <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HBO Max Card -->
+            <div class="group bg-gradient-to-br from-surface-dark/90 to-background-dark/95 rounded-2xl overflow-hidden shadow-xl border border-white/10 hover:border-primary transition-all duration-500 flex flex-col relative card-hover backdrop-blur-sm">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                <div class="h-52 w-full bg-cover bg-center relative" style='background-image: linear-gradient(rgba(0,0,0,0.3), rgba(19,19,43,0.8)), url("https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=800&q=80");'>
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-purple-600/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-purple-400/30 uppercase tracking-wider shadow-lg">Premium</span>
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-1 relative">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-white text-2xl font-black group-hover:text-primary transition-colors">HBO Max</h3>
+                        <span class="material-symbols-outlined text-gray-500 hover:text-purple-500 transition-colors cursor-pointer">favorite_border</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">Series icónicas, películas premiadas y contenido original de HBO y Warner Bros.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Estrenos</span>
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Sin Anuncios</span>
+                    </div>
+                    <div class="mt-auto flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex flex-col">
+                            <span class="text-[11px] text-primary uppercase font-bold tracking-widest">Mensual</span>
+                            <span class="text-white text-3xl font-black">S/ 13<span class="text-lg text-gray-400">.50</span></span>
+                        </div>
+                        <a class="bg-gradient-to-r from-white to-gray-200 text-black hover:from-primary hover:to-blue-500 hover:text-black px-6 py-3 rounded-full font-bold text-sm transition-all duration-300 flex items-center gap-2 shadow-lg transform hover:scale-105 active:scale-95" href="https://wa.me/51932509767?text=Quiero%20HBO%20Max%20🎭" target="_blank">
+                            Comprar
+                            <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spotify Card -->
+            <div class="group bg-gradient-to-br from-surface-dark/90 to-background-dark/95 rounded-2xl overflow-hidden shadow-xl border border-white/10 hover:border-primary transition-all duration-500 flex flex-col relative card-hover backdrop-blur-sm">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                <div class="h-52 w-full bg-cover bg-center relative" style='background-image: linear-gradient(rgba(0,0,0,0.3), rgba(19,19,43,0.8)), url("https://images.unsplash.com/photo-1614680376593-902f74cf0d41?w=800&q=80");'>
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-green-600/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-green-400/30 uppercase tracking-wider shadow-lg">Premium</span>
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-1 relative">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-white text-2xl font-black group-hover:text-primary transition-colors">Spotify Premium</h3>
+                        <span class="material-symbols-outlined text-gray-500 hover:text-green-500 transition-colors cursor-pointer">favorite_border</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">Millones de canciones sin anuncios. Descarga y escucha sin conexión.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Sin Anuncios</span>
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Offline</span>
+                    </div>
+                    <div class="mt-auto flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex flex-col">
+                            <span class="text-[11px] text-primary uppercase font-bold tracking-widest">Mensual</span>
+                            <span class="text-white text-3xl font-black">S/ 10<span class="text-lg text-gray-400">.00</span></span>
+                        </div>
+                        <a class="bg-gradient-to-r from-white to-gray-200 text-black hover:from-primary hover:to-blue-500 hover:text-black px-6 py-3 rounded-full font-bold text-sm transition-all duration-300 flex items-center gap-2 shadow-lg transform hover:scale-105 active:scale-95" href="https://wa.me/51932509767?text=Quiero%20Spotify%20Premium%20🎵" target="_blank">
+                            Comprar
+                            <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prime Video Card -->
+            <div class="group bg-gradient-to-br from-surface-dark/90 to-background-dark/95 rounded-2xl overflow-hidden shadow-xl border border-white/10 hover:border-primary transition-all duration-500 flex flex-col relative card-hover backdrop-blur-sm">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                <div class="h-52 w-full bg-cover bg-center relative" style='background-image: linear-gradient(rgba(0,0,0,0.3), rgba(19,19,43,0.8)), url("https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80");'>
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-cyan-600/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-cyan-400/30 uppercase tracking-wider shadow-lg">HD</span>
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-1 relative">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-white text-2xl font-black group-hover:text-primary transition-colors">Prime Video</h3>
+                        <span class="material-symbols-outlined text-gray-500 hover:text-cyan-500 transition-colors cursor-pointer">favorite_border</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">Contenido original de Amazon, películas y series exclusivas.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Originales</span>
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Descarga</span>
+                    </div>
+                    <div class="mt-auto flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex flex-col">
+                            <span class="text-[11px] text-primary uppercase font-bold tracking-widest">Mensual</span>
+                            <span class="text-white text-3xl font-black">S/ 11<span class="text-lg text-gray-400">.00</span></span>
+                        </div>
+                        <a class="bg-gradient-to-r from-white to-gray-200 text-black hover:from-primary hover:to-blue-500 hover:text-black px-6 py-3 rounded-full font-bold text-sm transition-all duration-300 flex items-center gap-2 shadow-lg transform hover:scale-105 active:scale-95" href="https://wa.me/51932509767?text=Quiero%20Prime%20Video%20📺" target="_blank">
+                            Comprar
+                            <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paramount+ Card -->
+            <div class="group bg-gradient-to-br from-surface-dark/90 to-background-dark/95 rounded-2xl overflow-hidden shadow-xl border border-white/10 hover:border-primary transition-all duration-500 flex flex-col relative card-hover backdrop-blur-sm">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                <div class="h-52 w-full bg-cover bg-center relative" style='background-image: linear-gradient(rgba(0,0,0,0.3), rgba(19,19,43,0.8)), url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80");'>
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4">
+                        <span class="bg-indigo-600/90 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-indigo-400/30 uppercase tracking-wider shadow-lg">Básico</span>
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-1 relative">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-white text-2xl font-black group-hover:text-primary transition-colors">Paramount+</h3>
+                        <span class="material-symbols-outlined text-gray-500 hover:text-indigo-500 transition-colors cursor-pointer">favorite_border</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">Deportes en vivo, noticias y una montaña de entretenimiento.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">Deportes</span>
+                        <span class="text-[10px] bg-white/5 text-gray-300 px-2 py-1 rounded-md font-semibold">En Vivo</span>
+                    </div>
+                    <div class="mt-auto flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex flex-col">
+                            <span class="text-[11px] text-primary uppercase font-bold tracking-widest">Mensual</span>
+                            <span class="text-white text-3xl font-black">S/ 10<span class="text-lg text-gray-400">.50</span></span>
+                        </div>
+                        <a class="bg-gradient-to-r from-white to-gray-200 text-black hover:from-primary hover:to-blue-500 hover:text-black px-6 py-3 rounded-full font-bold text-sm transition-all duration-300 flex items-center gap-2 shadow-lg transform hover:scale-105 active:scale-95" href="https://wa.me/51932509767?text=Quiero%20Paramount+%20⭐" target="_blank">
+                            Comprar
+                            <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="w-full px-4 md:px-10 py-20 bg-gradient-to-b from-transparent via-surface-dark/30 to-transparent">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-white text-4xl md:text-5xl font-black mb-4">¿Por Qué Elegir <span class="text-primary text-glow">Center</span>?</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Somos tu mejor opción para acceder a entretenimiento premium</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-surface-dark/80 to-background-dark/90 p-8 rounded-2xl border border-white/10 hover:border-primary transition-all duration-300 card-hover backdrop-blur-sm">
+                    <div class="w-16 h-16 bg-gradient-to-br from-primary to-blue-500 rounded-2xl flex items-center justify-center mb-6 shadow-[0_0_30px_rgba(0,229,255,0.4)]">
+                        <span class="material-symbols-outlined text-4xl text-white">bolt</span>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold mb-3">Entrega Instantánea</h3>
+                    <p class="text-gray-400 leading-relaxed">Recibe tus credenciales al instante por WhatsApp. Empieza a disfrutar en menos de 5 minutos.</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-surface-dark/80 to-background-dark/90 p-8 rounded-2xl border border-white/10 hover:border-primary transition-all duration-300 card-hover backdrop-blur-sm">
+                    <div class="w-16 h-16 bg-gradient-to-br from-success to-green-500 rounded-2xl flex items-center justify-center mb-6 shadow-[0_0_30px_rgba(0,255,136,0.4)]">
+                        <span class="material-symbols-outlined text-4xl text-white">verified_user</span>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold mb-3">100% Confiable</h3>
+                    <p class="text-gray-400 leading-relaxed">Cuentas verificadas y seguras. Garantizamos el funcionamiento de todos nuestros servicios.</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-surface-dark/80 to-background-dark/90 p-8 rounded-2xl border border-white/10 hover:border-primary transition-all duration-300 card-hover backdrop-blur-sm">
+                    <div class="w-16 h-16 bg-gradient-to-br from-secondary to-purple-500 rounded-2xl flex items-center justify-center mb-6 shadow-[0_0_30px_rgba(164,19,236,0.4)]">
+                        <span class="material-symbols-outlined text-4xl text-white">support_agent</span>
+                    </div>
+                    <h3 class="text-white text-2xl font-bold mb-3">Soporte 24/7</h3>
+                    <p class="text-gray-400 leading-relaxed">Estamos disponibles todo el día para resolver cualquier duda o problema que tengas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="w-full px-4 md:px-10 py-20">
+        <div class="max-w-[900px] mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-white text-4xl md:text-5xl font-black mb-4">Preguntas Frecuentes</h2>
+                <p class="text-gray-400 text-lg">Todo lo que necesitas saber sobre nuestros servicios</p>
+            </div>
+            
+            <div class="space-y-4">
+                <details class="group bg-gradient-to-br from-surface-dark/80 to-background-dark/90 rounded-2xl border border-white/10 hover:border-primary transition-all duration-300 backdrop-blur-sm overflow-hidden">
+                    <summary class="cursor-pointer p-6 font-bold text-lg text-white flex justify-between items-center">
+                        ¿Cómo recibo mi cuenta?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                        Una vez realizado el pago, recibirás inmediatamente las credenciales de acceso por WhatsApp. El proceso toma menos de 5 minutos.
+                    </div>
+                </details>
+                
+                <details class="group bg-gradient-to-br from-surface-dark/80 to-background-dark/90 rounded-2xl border border-white/10 hover:border-primary transition-all duration-300 backdrop-blur-sm overflow-hidden">
+                    <summary class="cursor-pointer p-6 font-bold text-lg text-white flex justify-between items-center">
+                        ¿Las cuentas son seguras?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                        Sí, todas nuestras cuentas son 100% legítimas y verificadas. Garantizamos su funcionamiento durante todo el período contratado.
+                    </div>
+                </details>
+                
+                <details class="group bg-gradient-to-br from-surface-dark/80 to-background-dark/90 rounded-2xl border border-white/10 hover:border-primary transition-all duration-300 backdrop-blur-sm overflow-hidden">
+                    <summary class="cursor-pointer p-6 font-bold text-lg text-white flex justify-between items-center">
+                        ¿Qué métodos de pago aceptan?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                        Aceptamos transferencias bancarias, Yape, Plin y otros métodos de pago locales. Contáctanos por WhatsApp para más detalles.
+                    </div>
+                </details>
+                
+                <details class="group bg-gradient-to-br from-surface-dark/80 to-background-dark/90 rounded-2xl border border-white/10 hover:border-primary transition-all duration-300 backdrop-blur-sm overflow-hidden">
+                    <summary class="cursor-pointer p-6 font-bold text-lg text-white flex justify-between items-center">
+                        ¿Puedo cambiar de plan después?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-400 leading-relaxed">
+                        Por supuesto. Puedes actualizar, cambiar o agregar más servicios en cualquier momento. Solo contáctanos por WhatsApp.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="w-full px-4 md:px-10 py-20">
+        <div class="max-w-[1000px] mx-auto">
+            <div class="bg-gradient-to-br from-primary/20 via-secondary/10 to-primary/20 rounded-3xl p-12 md:p-16 text-center border border-primary/30 shadow-[0_0_80px_rgba(0,229,255,0.2)] backdrop-blur-sm relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-br from-surface-dark/90 to-background-dark/80 -z-10"></div>
+                <div class="absolute -top-20 -right-20 w-64 h-64 bg-primary/20 rounded-full blur-[100px]"></div>
+                <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-secondary/20 rounded-full blur-[100px]"></div>
+                
+                <h2 class="text-white text-4xl md:text-6xl font-black mb-6 leading-tight">
+                    ¿Listo para Empezar?
+                </h2>
+                <p class="text-gray-300 text-xl mb-10 max-w-2xl mx-auto leading-relaxed">
+                    Únete a miles de usuarios satisfechos que ya disfrutan de entretenimiento premium a precios increíbles
+                </p>
+                
+                <a class="group inline-flex items-center gap-3 bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:from-[#128C7E] hover:to-[#25D366] transition-all text-white px-12 py-6 rounded-full font-black text-2xl shadow-[0_0_40px_rgba(37,211,102,0.6)] transform hover:scale-110 active:scale-95 border-2 border-white/30 gradient-animate" href="https://wa.me/51932509767?text=Hola%20Center!%20Quiero%20empezar%20ahora%20🚀" target="_blank">
+                    <svg fill="currentColor" height="36" viewBox="0 0 24 24" width="36" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.472 14.382C17.11 14.362 14.655 13.154 14.29 13.154C13.929 13.154 13.568 13.757 13.203 14.123C12.839 14.489 12.478 14.382 11.936 14.123C11.396 13.864 10.155 12.723 9.423 11.417C8.689 10.111 9.417 9.948 9.959 8.868C10.5 7.788 10.231 7.246 10.051 6.885C9.871 6.524 8.789 3.931 8.246 2.894C7.705 1.858 7.164 2.272 6.804 2.272C6.444 2.272 6.082 2.292 5.72 2.292C5.359 2.292 4.755 2.455 4.394 2.997C4.033 3.539 2.5 4.978 2.5 7.915C2.5 10.852 4.636 13.689 4.997 14.123C5.358 14.557 9.17 20.355 14.976 22.868C20.781 25.38 20.781 23.57 21.324 23.393C21.866 23.216 23.673 22.25 24 21.307C24.327 20.364 24.327 19.554 24.146 19.374C23.965 19.193 23.513 19.013 23.061 18.992V18.992H23.061V18.992C23.061 18.992 17.834 14.402 17.472 14.382Z"></path>
+                    </svg>
+                    <span>Contactar Ahora</span>
+                    <span class="material-symbols-outlined text-[32px] group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                </a>
+                
+                <div class="mt-8 flex flex-col items-center gap-2">
+                    <p class="text-gray-300 text-lg font-semibold flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">call</span>
+                        +51 932 509 767
+                    </p>
+                    <p class="text-gray-500 text-sm">Respuesta inmediata • Disponible 24/7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="w-full bg-[#05050b] border-t border-white/10 py-12 mt-auto z-10">
+    <div class="max-w-[1200px] mx-auto px-4 md:px-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="material-symbols-outlined text-primary text-3xl">bolt</span>
+                    <h3 class="text-white text-xl font-black">CENTER</h3>
+                </div>
+                <p class="text-gray-400 text-sm leading-relaxed">Tu mejor opción para acceder a plataformas de streaming premium a precios increíbles.</p>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-4">Servicios</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-primary transition-colors">Netflix Premium</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Disney+</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">HBO Max</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Spotify Premium</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-4">Contacto</h4>
+                <ul class="space-y-3 text-gray-400 text-sm">
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-[18px]">call</span>
+                        +51 932 509 767
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+                        Disponible 24/7
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+                        Perú
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2 text-white/50">
+                <span class="material-symbols-outlined text-xl text-primary/50">bolt</span>
+                <span class="text-sm font-medium">© 2024 Center. Todos los derechos reservados.</span>
+            </div>
+            <div class="flex gap-6">
+                <a class="text-gray-500 hover:text-primary text-sm transition-colors" href="#">Términos</a>
+                <a class="text-gray-500 hover:text-primary text-sm transition-colors" href="#">Privacidad</a>
+                <a class="text-gray-500 hover:text-primary text-sm transition-colors" href="https://wa.me/51932509767" target="_blank">Contacto</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-50 flex items-center justify-center size-20 bg-gradient-to-br from-[#25D366] to-[#128C7E] hover:from-[#128C7E] hover:to-[#25D366] text-white rounded-full shadow-[0_8px_30px_rgba(37,211,102,0.5)] transition-all hover:scale-110 active:scale-90 whatsapp-pulse border-2 border-white/20" href="https://wa.me/51932509767?text=Hola%20Center!%20Necesito%20ayuda%20💬" target="_blank">
+    <svg fill="currentColor" height="40" viewBox="0 0 24 24" width="40" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.472 14.382C17.11 14.362 14.655 13.154 14.29 13.154C13.929 13.154 13.568 13.757 13.203 14.123C12.839 14.489 12.478 14.382 11.936 14.123C11.396 13.864 10.155 12.723 9.423 11.417C8.689 10.111 9.417 9.948 9.959 8.868C10.5 7.788 10.231 7.246 10.051 6.885C9.871 6.524 8.789 3.931 8.246 2.894C7.705 1.858 7.164 2.272 6.804 2.272C6.444 2.272 6.082 2.292 5.72 2.292C5.359 2.292 4.755 2.455 4.394 2.997C4.033 3.539 2.5 4.978 2.5 7.915C2.5 10.852 4.636 13.689 4.997 14.123C5.358 14.557 9.17 20.355 14.976 22.868C20.781 25.38 20.781 23.57 21.324 23.393C21.866 23.216 23.673 22.25 24 21.307C24.327 20.364 24.327 19.554 24.146 19.374C23.965 19.193 23.513 19.013 23.061 18.992V18.992H23.061V18.992C23.061 18.992 17.834 14.402 17.472 14.382Z"></path>
+    </svg>
+</a>
+
+</body>
+</html>
